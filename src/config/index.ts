@@ -14,7 +14,10 @@ const config = {
   jwt_refresh_expires_in: process.env.JWT_REFRESH_EXPIRES_IN || "7d",
   stripe_secret_key: process.env.STRIPE_SECRET_KEY || "",
   stripe_webhook_secret: process.env.STRIPE_WEBHOOK_SECRET || "",
-  google_client_id: process.env.GOOGLE_CLIENT_ID
+  google_client_id: process.env.GOOGLE_CLIENT_ID,
+  gemini_api_key: process.env.GEMINI_API_KEY || "",
+  ai_model: process.env.AI_MODEL || "gemini-3.5-flash-lite",
+  ai_timeout_ms: parseInt(process.env.AI_TIMEOUT_MS || "15000", 10),
 };
 
 export default config;

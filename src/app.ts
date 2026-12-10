@@ -13,6 +13,7 @@ import { ReviewRoutes } from "./modules/review/review.routes";
 import { TechnicianManageRoutes } from "./modules/technician/technician.manage.routes";
 import { AdminRoutes } from "./modules/admin/admin.route";
 import { PaymentRoutes } from "./modules/payment/payment.routes";
+import { AiRoutes } from "./modules/ai/ai.route";
 
 
 // Route imports
@@ -63,6 +64,9 @@ app.use("/api/technician", TechnicianManageRoutes);
 
 // Admin
 app.use("/api/admin", AdminRoutes);
+
+// AI Assistant
+app.use("/api/ai", AiRoutes);
 
 
 // Error Handlers
